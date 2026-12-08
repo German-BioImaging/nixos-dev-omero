@@ -7,8 +7,8 @@ requires-python = ">=3.12,<3.13"
 # Base runtime deps for omero-web + common utilities you actually use
 dependencies = [
   # OMERO web stack
-  "omero-web==5.29.2",
-  "Django==4.2.24",
+  "omero-web",
+  "Django",
   # OMERO plugins
   "parade-crossfilter",
   "omero-iviewer",
