@@ -62,7 +62,7 @@ git clone git@github.com:German-BioImaging/nixos-dev-omero.git
 
 cd ~/nixos-dev-omero  # This repo
 cat ./initial/.bashrc >> ~/.bashrc
-cat ./initial/.bashr_profile >> ~/.bash_profile
+cat ./initial/.bash_profile >> ~/.bash_profile
 ```
 
 Now we can cd into the repo folder and setup the environment. 
